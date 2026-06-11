@@ -1,0 +1,36 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+.env
+
+# Python Cache & Bytecode
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data, Spreadsheets & Serialized Files
+*.csv
+*.tsv
+*.pickle
+*.pkl
+*.dat
+
+# Large model files/directories
+ZombieApi/data/
+ZombieApi/artifacts/*.pkl
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# IDEs and Editors
+.vscode/
+.idea/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# Logs and Artifacts
+*.log
